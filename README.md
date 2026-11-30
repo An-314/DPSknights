@@ -8,7 +8,7 @@
 
 [打开计算器](https://an-314.github.io/DPSknights/) · [莫菲丝上线前预演](https://an-314.github.io/DPSknights/#preview-morpheus)
 
-莫菲丝的[血狼测评口径](https://an-314.github.io/DPSknights/#preview-morpheus-wolf)按作者的上线前条件复算各技能，曲线可查看敌方法抗 0–100 时的逐击伤害和三技能主目标总伤、DPS。[自定义推演](https://an-314.github.io/DPSknights/#preview-morpheus-simulation)可调整卡尔顿站位、逐目标法抗无视和噩梦惊醒条件。
+莫菲丝预演支持在当前面板与站位下比较技能叠层、惊醒、邻敌溅射和附身落点。敌方法抗 0–100 的曲线按选定条件重新模拟。页底的[测评核对资料](https://an-314.github.io/DPSknights/#preview-morpheus-wolf)保留作者的固定面板和伤害口径。
 
 ## 站点与依赖
 
