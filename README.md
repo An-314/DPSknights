@@ -8,7 +8,7 @@
 
 [打开计算器](https://an-314.github.io/DPSknights/) · [莫菲丝上线前预演](https://an-314.github.io/DPSknights/#preview-morpheus)
 
-莫菲丝的技能倍率采用玩家提供的上线前参考数值。预演支持调整卡尔顿的数量与站位、每个目标的法抗无视和噩梦惊醒条件。
+莫菲丝的[血狼测评口径](https://an-314.github.io/DPSknights/#preview-morpheus-wolf)按作者的上线前条件复算各技能，曲线可查看敌方法抗 0–100 时的逐击伤害和三技能主目标总伤、DPS。[自定义推演](https://an-314.github.io/DPSknights/#preview-morpheus-simulation)可调整卡尔顿站位、逐目标法抗无视和噩梦惊醒条件。
 
 ## 站点与依赖
 
