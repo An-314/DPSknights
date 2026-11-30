@@ -6,7 +6,9 @@
 
 卫戍协议按装备、分队、盟约、干员特质等来源选择增益。可分别设定人数和累计层数，按普通或精锐棋子比较本体输出。
 
-[打开计算器](https://an-314.github.io/DPSknights/)
+[打开计算器](https://an-314.github.io/DPSknights/) · [莫菲丝上线前预演](https://an-314.github.io/DPSknights/#preview-morpheus)
+
+莫菲丝的技能倍率采用玩家提供的上线前参考数值。预演支持调整卡尔顿的数量与站位、每个目标的法抗无视和噩梦惊醒条件。
 
 ## 站点与依赖
 
